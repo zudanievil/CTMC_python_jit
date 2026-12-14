@@ -1,0 +1,9 @@
+# written for python3.13, but logically should work with any 3.9+ version
+ipython
+jupyter
+
+numpy
+scipy
+pandas
+matplotlib
+numba
